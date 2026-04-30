@@ -1,0 +1,49 @@
+# Práctica 3 — Agente de Control con Aprendizaje por Refuerzo (Pendulum-v1)
+
+## Descripción
+
+Desarrollo de un agente que, mediante aprendizaje por refuerzo, controle el entorno **Pendulum-v1** de [Gymnasium](https://gymnasium.farama.org/environments/classic_control/pendulum/). El entorno simula un péndulo simple al que se le puede aplicar una fuerza rotacional; el objetivo es mantener el péndulo en posición vertical sobre su eje.
+
+---
+
+## Trabajo a Realizar
+
+### Implementación
+Implementar los siguientes algoritmos en el entorno Pendulum-v1:
+- **Monte Carlo control** (ε-soft on-policy)
+- **SARSA**
+- **Q-Learning**
+
+El estado del entorno y las acciones toman valores continuos. Se recomienda discretizarlos (p.ej. en 20 intervalos), empezando con discretizaciones gruesas y refinando progresivamente.
+
+### Entrenamiento
+- Limitar la duración de los episodios a **10 segundos**
+- Entrenar durante suficientes episodios para observar convergencia
+- Evaluar según **retorno medio por episodio** y **velocidad de convergencia**
+
+---
+
+## Preguntas a Responder
+
+1. **Discretización** — ¿Qué discretización has aplicado?
+2. **Hiperparámetros** — ¿Qué valores has utilizado? ¿Cómo los has seleccionado? ¿Por qué son más adecuados que otros?
+3. **Política final** — ¿Qué algoritmo obtiene mejor política determinista? Justificar con resultados experimentales.
+4. **Rendimiento durante el aprendizaje** — ¿Qué algoritmo obtiene mayor retorno mientras sigue aprendiendo? Relacionar con exploración y estabilidad.
+5. **Robustez ante perturbaciones** — Con ruido en la acción (p=0.05 de ejecutar [-2.0] o [2.0] aleatoriamente), ¿qué algoritmo es más robusto? ¿Cómo adaptar el aprendizaje para estos casos?
+
+---
+
+## Entrega
+
+- **Fecha límite:** 12 de mayo a las 23:59
+- **Modalidad:** Parejas (obligatorio). Solo un miembro entrega.
+
+### Contenido de la entrega
+- Notebook(s) o script(s) de Python con los algoritmos y experimentos
+- Informe en **PDF** con justificación de decisiones y respuestas a las preguntas *(las respuestas solo se califican si están en el PDF)*
+
+---
+
+## Notas
+
+- Usar Jupyter si se quiere renderizar el entorno (`render_mode='human'`)
